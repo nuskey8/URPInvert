@@ -1,0 +1,9 @@
+{
+    "name": "com.nuskey.urp-invert",
+    "version": "1.0.0",
+    "displayName": "URP Invert",
+    "description": "A simple Unity URP post-processing effect to invert colors.",
+    "author": {
+        "name": "nuskey"
+    }
+}
