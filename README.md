@@ -4,6 +4,11 @@ A simple Unity URP post-processing effect to invert colors.
 
 ![img](docs/images/invert-sample.png)
 
+## Requirements
+
+- Unity 6.0 or later
+- URP 17.0 or later
+
 ## Installation
 
 Open the Package Manager and enter the following URL in `+` > `Add package from git URL...`:
